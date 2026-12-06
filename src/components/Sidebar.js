@@ -26,7 +26,7 @@ export default function Sidebar() {
   const dark = theme === 'dark'
 
   return (
-    <header className="border-b-2 border-line bg-bg px-5 py-5 lg:fixed lg:px-7 lg:py-9 lg:inset-y-0 lg:left-0 lg:flex lg:w-80 lg:flex-col lg:overflow-y-auto lg:border-b-0 lg:border-r-2">
+    <header className="border-b-2 border-line px-5 py-5 lg:fixed lg:px-7 lg:py-9 lg:inset-y-0 lg:left-0 lg:flex lg:w-80 lg:flex-col lg:overflow-y-auto lg:border-b-0 lg:border-r-2">
       <div className="flex items-center gap-4 lg:flex-col lg:gap-4 lg:text-center">
         <img src="/images/avatar.webp" alt="Portrait of Rhammzthienne Tindoy" width="480" height="640" className="size-16 shrink-0 rounded-full border-2 border-line bg-white object-cover object-[50%_40%] lg:size-32" />
         <div className="min-w-0 wrap-anywhere">

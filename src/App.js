@@ -3,6 +3,7 @@ import { useEffect, useRef } from 'react'
 import { BrowserRouter, StaticRouter, Routes, Route, useLocation } from 'react-router-dom'
 import Sidebar from './components/Sidebar'
 import CursorRing from './components/CursorRing'
+import SiteBackground from './components/SiteBackground'
 import PageTransition from './components/PageTransition'
 import { pages, profile } from './data/site'
 import Home from './views/Home'
@@ -33,6 +34,7 @@ function Shell() {
     <>
       <a href="#main" className="btn sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50">Skip to content</a>
       <RouteEffects />
+      <SiteBackground />
       <Sidebar />
       <CursorRing />
       <main id="main" tabIndex={-1} className="px-5 py-8 outline-none lg:ml-80 lg:px-10 lg:py-8">
